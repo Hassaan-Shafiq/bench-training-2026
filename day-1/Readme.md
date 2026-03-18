@@ -1,0 +1,2 @@
+
+I built three Python exercises: one that uses variables and does simple calculations, one that classifies grades with a function and a loop, and one that generates multiplication tables based on user input.The biggest challenge was formatting the multiplication table neatly and making sure invalid input was handled correctly. Next time, I would add more input validation and maybe let the user print multiple tables at once more easily.
