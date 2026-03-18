@@ -1,0 +1,1 @@
+A list is an ordered collection of items, accessed by index. We use it for sequences where order matters. Dict is an unordered collection of key-value pairs, accessed by key. We use it when we need fast lookups or mappings.
